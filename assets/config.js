@@ -39,10 +39,13 @@ window.SITE = {
     "tapcloud": "https://s.rtxk.us/s/5qv7zcn",
     "lvpn": "https://s.rtxk.us/s/bnwjgrx",
     "shunchang": "https://t.rtxk.us/t/k2pajrb",
+    "doggygo": "https://i.rtxk.us/i/bs8agb7",
     "tifa": "https://i.rtxk.us/i/muxcy6r",
     "wugui": "https://s.rtxk.us/s/5krgzu4",
     "kuajing": "https://s.rtxk.us/s/4dhmqvu",
-    "m78star": "https://i.rtxk.us/i/n3p4cbs"
+    "m78star": "https://i.rtxk.us/i/n3p4cbs",
+    "zodaccess": "https://s.rtxk.us/s/crfu5qe",
+    "hkbeup": "https://s.rtxk.us/s/bdh9ykb"
   },
   code: {
     "mitce": "like20",
@@ -79,10 +82,13 @@ window.SITE = {
     "tapcloud": "xiaoqi",
     "lvpn": "",
     "shunchang": "",
+    "doggygo": "",
     "tifa": "",
     "wugui": "",
     "kuajing": "",
-    "m78star": ""
+    "m78star": "",
+    "zodaccess": "",
+    "hkbeup": ""
   }
 };
 
