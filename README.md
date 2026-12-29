@@ -4,7 +4,7 @@
 
 # 机场推荐 2026｜科学上网机场评测与对比 · AIRXVC 领航
 
-**AIRXVC 领航** 是独立的 **机场推荐 / 机场评测** 开源仓库与站点，汇总 41 家高速稳定 **科学上网机场**（翻墙机场 / 代理订阅服务），按线路类型（IEPL 专线、直连、中转）、协议（Trojan、VLESS、Reality、Hysteria2、Shadowsocks）、Netflix / Disney+ / ChatGPT 解锁与性价比横向对比，帮你 3 分钟选对机场。
+**AIRXVC 领航** 是独立的 **机场推荐 / 机场评测** 开源仓库与站点，汇总 43 家高速稳定 **科学上网机场**（翻墙机场 / 代理订阅服务），按线路类型（IEPL 专线、直连、中转）、协议（Trojan、VLESS、Reality、Hysteria2、Shadowsocks）、Netflix / Disney+ / ChatGPT 解锁与性价比横向对比，帮你 3 分钟选对机场。
 
 在线站点：**[air-xvc.github.io](https://air-xvc.github.io/)** ｜ 本仓库：**[air-xvc/air-xvc.github.io](https://github.com/air-xvc/air-xvc.github.io)** ｜ 数据更新：2026-07
 
@@ -34,7 +34,7 @@
 | --- | --- |
 | 仓库名 | `air-xvc/air-xvc.github.io` |
 | 线上站点 | [https://air-xvc.github.io](https://air-xvc.github.io/) |
-| 收录机场 | **41** 家（榜单 + 机场大全） |
+| 收录机场 | **43** 家（榜单 + 机场大全） |
 | 更新节奏 | 随套餐 / 线路变动维护（当前 2026-07） |
 | 数据来源 | 公开套餐信息 + 场景向评测摘要 |
 | 使用方式 | 打开站点挑机场，或直接读下方榜单与对比表 |
@@ -52,7 +52,7 @@ English: Independent **proxy / VPN-like subscription (机场)** reviews and rank
 
 ## 2026 精选机场榜单
 
-以下为 **41 家机场** 的推荐与评测摘要，按「综合稳定性 + 性价比 + 场景适配」整理。完整图文评测见各机场详情页。
+以下为 **43 家机场** 的推荐与评测摘要，按「综合稳定性 + 性价比 + 场景适配」整理。完整图文评测见各机场详情页。
 
 ### 01. Mitce 机场推荐  ·  「榜一推荐」
 
@@ -292,7 +292,24 @@ Tifa 是一家主打『不限设备 + 不限速』的平价口粮机场（官方
 
 **完整评测与优惠信息 → [Tifa 机场评测](https://air-xvc.github.io/tifa/)**
 
-### 15. 快雷GO Kuailei GO 机场推荐  ·  「晚高峰加速」
+### 15. 飞鸟云 FlyingBird 机场推荐  ·  「全档不限速」
+
+<img src="assets/og/flyingbird.png" alt="飞鸟云 FlyingBird 机场评测与推荐 · 科学上网" width="720">
+
+> 最低档也不缩水：¥15/月 100G 起，四个档位全部不限设备、不限速，每 G 单价都是 ¥0.15，买小档不吃亏；年付统一 8 折，青铜档折合 ¥12/月，换套餐时旧套餐还能折抵
+
+- **线路类型**：线路类型官网套餐页未标注（仅写「全球节点分布」）
+- **主要协议**：以官网订阅为准
+- **流媒体解锁**：以试用为准
+- **覆盖地区**：官网标注「全球节点分布」，套餐页未列具体地区（登录后查看节点列表）
+- **起步价**：¥15 起 / 月 100G（月付 / 季付 / 半年付 / 年付（另有一次性流量重置包））
+- **最适合**：全档不限设备 · 不限速
+
+飞鸟云（FlyingBird）的套餐很好懂：青铜、白银、黄金、钻石四档只差流量，设备数和速率全都不限，不像不少机场把限速、限设备留给入门档。月付单价四档都是 ¥0.15/G，所以按实际用量买就行，不必为了「更划算」硬上大档；真正省钱的是年付 8 折。适合设备多、想先花 ¥15 试水的个人和家庭。注意：套餐页没有写明线路类型、协议和流媒体解锁，本站也暂未查到独立评测，建议先买月付，测过晚高峰和常用平台再考虑年付。
+
+**完整评测与优惠信息 → [飞鸟云 FlyingBird 机场评测](https://air-xvc.github.io/flyingbird/)**
+
+### 16. 快雷GO Kuailei GO 机场推荐  ·  「晚高峰加速」
 
 <img src="assets/og/kuailei.png" alt="快雷GO Kuailei GO 机场评测与推荐 · 科学上网" width="720">
 
@@ -309,7 +326,7 @@ Tifa 是一家主打『不限设备 + 不限速』的平价口粮机场（官方
 
 **完整评测与优惠信息 → [快雷GO Kuailei GO 机场评测](https://air-xvc.github.io/kuailei/)**
 
-### 16. 好鸭 NiceDuck 机场推荐  ·  「追剧全能」
+### 17. 好鸭 NiceDuck 机场推荐  ·  「追剧全能」
 
 <img src="assets/og/niceduck.png" alt="好鸭 NiceDuck 机场评测与推荐 · 科学上网" width="720">
 
@@ -326,7 +343,7 @@ Tifa 是一家主打『不限设备 + 不限速』的平价口粮机场（官方
 
 **完整评测与优惠信息 → [好鸭 NiceDuck 机场评测](https://air-xvc.github.io/niceduck/)**
 
-### 17. 流量光 LiuLiangGuang 机场推荐  ·  「流媒体重度」
+### 18. 流量光 LiuLiangGuang 机场推荐  ·  「流媒体重度」
 
 <img src="assets/og/llguang.png" alt="流量光 LiuLiangGuang 机场评测与推荐 · 科学上网" width="720">
 
@@ -343,7 +360,7 @@ Tifa 是一家主打『不限设备 + 不限速』的平价口粮机场（官方
 
 **完整评测与优惠信息 → [流量光 LiuLiangGuang 机场评测](https://air-xvc.github.io/llguang/)**
 
-### 18. NiceCloud 机场推荐  ·  「灵活流量」
+### 19. NiceCloud 机场推荐  ·  「灵活流量」
 
 <img src="assets/og/nicecloud.png" alt="NiceCloud 机场评测与推荐 · 科学上网" width="720">
 
@@ -360,7 +377,7 @@ Tifa 是一家主打『不限设备 + 不限速』的平价口粮机场（官方
 
 **完整评测与优惠信息 → [NiceCloud 机场评测](https://air-xvc.github.io/nicecloud/)**
 
-### 19. 乌龟加速 Turtle Speed 机场推荐  ·  「IEPL 追剧专线」
+### 20. 乌龟加速 Turtle Speed 机场推荐  ·  「IEPL 追剧专线」
 
 <img src="assets/og/wugui.png" alt="乌龟加速 Turtle Speed 机场评测与推荐 · 科学上网" width="720">
 
@@ -377,7 +394,7 @@ Tifa 是一家主打『不限设备 + 不限速』的平价口粮机场（官方
 
 **完整评测与优惠信息 → [乌龟加速 Turtle Speed 机场评测](https://air-xvc.github.io/wugui/)**
 
-### 20. 跨境Cloud KuaJing Cloud 机场推荐  ·  「跨境电商专线」
+### 21. 跨境Cloud KuaJing Cloud 机场推荐  ·  「跨境电商专线」
 
 <img src="assets/og/kuajing.png" alt="跨境Cloud KuaJing Cloud 机场评测与推荐 · 科学上网" width="720">
 
@@ -394,7 +411,7 @@ Tifa 是一家主打『不限设备 + 不限速』的平价口粮机场（官方
 
 **完整评测与优惠信息 → [跨境Cloud KuaJing Cloud 机场评测](https://air-xvc.github.io/kuajing/)**
 
-### 21. M78星云 M78 Nebula 机场推荐  ·  「稀有节点·Emby」
+### 22. M78星云 M78 Nebula 机场推荐  ·  「稀有节点·Emby」
 
 <img src="assets/og/m78star.png" alt="M78星云 M78 Nebula 机场评测与推荐 · 科学上网" width="720">
 
@@ -411,7 +428,7 @@ M78星云是 2023 年 8 月上线的老牌中转机场（BGP 中转 + 广港 IEP
 
 **完整评测与优惠信息 → [M78星云 M78 Nebula 机场评测](https://air-xvc.github.io/m78star/)**
 
-### 22. OuO 机场推荐
+### 23. OuO 机场推荐
 
 <img src="assets/og/ouo.png" alt="OuO 机场评测与推荐 · 科学上网" width="720">
 
@@ -428,7 +445,7 @@ M78星云是 2023 年 8 月上线的老牌中转机场（BGP 中转 + 广港 IEP
 
 **完整评测与优惠信息 → [OuO 机场评测](https://air-xvc.github.io/ouo/)**
 
-### 23. 69云 69Yun 机场推荐
+### 24. 69云 69Yun 机场推荐
 
 <img src="assets/og/yun69.png" alt="69云 69Yun 机场评测与推荐 · 科学上网" width="720">
 
@@ -445,7 +462,7 @@ M78星云是 2023 年 8 月上线的老牌中转机场（BGP 中转 + 广港 IEP
 
 **完整评测与优惠信息 → [69云 69Yun 机场评测](https://air-xvc.github.io/yun69/)**
 
-### 24. 蛋挞机场 DanTa 机场推荐
+### 25. 蛋挞机场 DanTa 机场推荐
 
 <img src="assets/og/danta.png" alt="蛋挞机场 DanTa 机场评测与推荐 · 科学上网" width="720">
 
@@ -462,7 +479,7 @@ M78星云是 2023 年 8 月上线的老牌中转机场（BGP 中转 + 广港 IEP
 
 **完整评测与优惠信息 → [蛋挞机场 DanTa 机场评测](https://air-xvc.github.io/danta/)**
 
-### 25. KTM Cloud 机场推荐
+### 26. KTM Cloud 机场推荐
 
 <img src="assets/og/ktmcloud.png" alt="KTM Cloud 机场评测与推荐 · 科学上网" width="720">
 
@@ -479,7 +496,7 @@ KTM Cloud 是 2023 年上线的中转机场，采用 VMess + Hysteria2 双协议
 
 **完整评测与优惠信息 → [KTM Cloud 机场评测](https://air-xvc.github.io/ktmcloud/)**
 
-### 26. 牛逼 Niubi 机场推荐
+### 27. 牛逼 Niubi 机场推荐
 
 <img src="assets/og/niubi.png" alt="牛逼 Niubi 机场评测与推荐 · 科学上网" width="720">
 
@@ -496,7 +513,7 @@ KTM Cloud 是 2023 年上线的中转机场，采用 VMess + Hysteria2 双协议
 
 **完整评测与优惠信息 → [牛逼 Niubi 机场评测](https://air-xvc.github.io/niubi/)**
 
-### 27. 雪山机场 XueShan 机场推荐
+### 28. 雪山机场 XueShan 机场推荐
 
 <img src="assets/og/xueshan.png" alt="雪山机场 XueShan 机场评测与推荐 · 科学上网" width="720">
 
@@ -513,7 +530,7 @@ KTM Cloud 是 2023 年上线的中转机场，采用 VMess + Hysteria2 双协议
 
 **完整评测与优惠信息 → [雪山机场 XueShan 机场评测](https://air-xvc.github.io/xueshan/)**
 
-### 28. 游隼云 YouSun 机场推荐
+### 29. 游隼云 YouSun 机场推荐
 
 <img src="assets/og/yousun.png" alt="游隼云 YouSun 机场评测与推荐 · 科学上网" width="720">
 
@@ -530,7 +547,7 @@ KTM Cloud 是 2023 年上线的中转机场，采用 VMess + Hysteria2 双协议
 
 **完整评测与优惠信息 → [游隼云 YouSun 机场评测](https://air-xvc.github.io/yousun/)**
 
-### 29. Hneko云机场 Hneko 机场推荐
+### 30. Hneko云机场 Hneko 机场推荐
 
 <img src="assets/og/hneko.png" alt="Hneko云机场 Hneko 机场评测与推荐 · 科学上网" width="720">
 
@@ -547,7 +564,7 @@ KTM Cloud 是 2023 年上线的中转机场，采用 VMess + Hysteria2 双协议
 
 **完整评测与优惠信息 → [Hneko云机场 Hneko 机场评测](https://air-xvc.github.io/hneko/)**
 
-### 30. 超实惠加速 ChaoShiHui 机场推荐
+### 31. 超实惠加速 ChaoShiHui 机场推荐
 
 <img src="assets/og/chaoshihui.png" alt="超实惠加速 ChaoShiHui 机场评测与推荐 · 科学上网" width="720">
 
@@ -564,7 +581,7 @@ KTM Cloud 是 2023 年上线的中转机场，采用 VMess + Hysteria2 双协议
 
 **完整评测与优惠信息 → [超实惠加速 ChaoShiHui 机场评测](https://air-xvc.github.io/chaoshihui/)**
 
-### 31. 凌云加速 LingYun 机场推荐
+### 32. 凌云加速 LingYun 机场推荐
 
 <img src="assets/og/lingyun.png" alt="凌云加速 LingYun 机场评测与推荐 · 科学上网" width="720">
 
@@ -581,7 +598,7 @@ KTM Cloud 是 2023 年上线的中转机场，采用 VMess + Hysteria2 双协议
 
 **完整评测与优惠信息 → [凌云加速 LingYun 机场评测](https://air-xvc.github.io/lingyun/)**
 
-### 32. 极速机场 JiSu 机场推荐
+### 33. 极速机场 JiSu 机场推荐
 
 <img src="assets/og/jisu.png" alt="极速机场 JiSu 机场评测与推荐 · 科学上网" width="720">
 
@@ -598,7 +615,7 @@ KTM Cloud 是 2023 年上线的中转机场，采用 VMess + Hysteria2 双协议
 
 **完整评测与优惠信息 → [极速机场 JiSu 机场评测](https://air-xvc.github.io/jisu/)**
 
-### 33. 良心云 Liangxin 机场推荐
+### 34. 良心云 Liangxin 机场推荐
 
 <img src="assets/og/liangxin.png" alt="良心云 Liangxin 机场评测与推荐 · 科学上网" width="720">
 
@@ -615,7 +632,7 @@ KTM Cloud 是 2023 年上线的中转机场，采用 VMess + Hysteria2 双协议
 
 **完整评测与优惠信息 → [良心云 Liangxin 机场评测](https://air-xvc.github.io/liangxin/)**
 
-### 34. 一分机场 YiFen 机场推荐
+### 35. 一分机场 YiFen 机场推荐
 
 <img src="assets/og/yifen.png" alt="一分机场 YiFen 机场评测与推荐 · 科学上网" width="720">
 
@@ -632,7 +649,7 @@ KTM Cloud 是 2023 年上线的中转机场，采用 VMess + Hysteria2 双协议
 
 **完整评测与优惠信息 → [一分机场 YiFen 机场评测](https://air-xvc.github.io/yifen/)**
 
-### 35. 顶级机场 DingJi 机场推荐
+### 36. 顶级机场 DingJi 机场推荐
 
 <img src="assets/og/dingji.png" alt="顶级机场 DingJi 机场评测与推荐 · 科学上网" width="720">
 
@@ -649,7 +666,7 @@ KTM Cloud 是 2023 年上线的中转机场，采用 VMess + Hysteria2 双协议
 
 **完整评测与优惠信息 → [顶级机场 DingJi 机场评测](https://air-xvc.github.io/dingji/)**
 
-### 36. 赔钱机场 PeiQian 机场推荐
+### 37. 赔钱机场 PeiQian 机场推荐
 
 <img src="assets/og/peiqian.png" alt="赔钱机场 PeiQian 机场评测与推荐 · 科学上网" width="720">
 
@@ -666,7 +683,7 @@ KTM Cloud 是 2023 年上线的中转机场，采用 VMess + Hysteria2 双协议
 
 **完整评测与优惠信息 → [赔钱机场 PeiQian 机场评测](https://air-xvc.github.io/peiqian/)**
 
-### 37. 卷王机场 JuanWang 机场推荐
+### 38. 卷王机场 JuanWang 机场推荐
 
 <img src="assets/og/juanwang.png" alt="卷王机场 JuanWang 机场评测与推荐 · 科学上网" width="720">
 
@@ -683,7 +700,7 @@ KTM Cloud 是 2023 年上线的中转机场，采用 VMess + Hysteria2 双协议
 
 **完整评测与优惠信息 → [卷王机场 JuanWang 机场评测](https://air-xvc.github.io/juanwang/)**
 
-### 38. 清风云 QingFeng 机场推荐
+### 39. 清风云 QingFeng 机场推荐
 
 <img src="assets/og/qingfeng.png" alt="清风云 QingFeng 机场评测与推荐 · 科学上网" width="720">
 
@@ -700,7 +717,7 @@ KTM Cloud 是 2023 年上线的中转机场，采用 VMess + Hysteria2 双协议
 
 **完整评测与优惠信息 → [清风云 QingFeng 机场评测](https://air-xvc.github.io/qingfeng/)**
 
-### 39. 飞狗 FeiGou 机场推荐
+### 40. 飞狗 FeiGou 机场推荐
 
 <img src="assets/og/feigou.png" alt="飞狗 FeiGou 机场评测与推荐 · 科学上网" width="720">
 
@@ -717,7 +734,7 @@ KTM Cloud 是 2023 年上线的中转机场，采用 VMess + Hysteria2 双协议
 
 **完整评测与优惠信息 → [飞狗 FeiGou 机场评测](https://air-xvc.github.io/feigou/)**
 
-### 40. 顺畅网络 ShunChang 机场推荐
+### 41. 顺畅网络 ShunChang 机场推荐
 
 <img src="assets/og/shunchang.png" alt="顺畅网络 ShunChang 机场评测与推荐 · 科学上网" width="720">
 
@@ -734,7 +751,7 @@ KTM Cloud 是 2023 年上线的中转机场，采用 VMess + Hysteria2 双协议
 
 **完整评测与优惠信息 → [顺畅网络 ShunChang 机场评测](https://air-xvc.github.io/shunchang/)**
 
-### 41. 狗狗加速 DoggyGo 机场推荐
+### 42. 狗狗加速 DoggyGo 机场推荐
 
 <img src="assets/og/doggygo.png" alt="狗狗加速 DoggyGo 机场评测与推荐 · 科学上网" width="720">
 
@@ -750,6 +767,23 @@ KTM Cloud 是 2023 年上线的中转机场，采用 VMess + Hysteria2 双协议
 狗狗加速（DoggyGo）是 2021 年起运营的老站，最大不同是自研官方客户端（iOS「Doggygo VPN Fast & Secure」、安卓 / 鸿蒙官方 App）配独家 Any/M/Quic 协议，新手不用折腾 Clash 配置；节点规模大（30 城 384 台），豪华档覆盖东南亚与南美冷门落地，适合要低价区订阅或特殊地区 IP 的用户。注意：标准档限速 100M、仅 2 设备，建议直接上高级档（不限速 3 设备）；一经支付不退款、续期不重置流量，且官网域名常被墙需走邀请链接进入，先买月付验证晚高峰。
 
 **完整评测与优惠信息 → [狗狗加速 DoggyGo 机场评测](https://air-xvc.github.io/doggygo/)**
+
+### 43. 龙猫云 TotoroCloud 机场推荐
+
+<img src="assets/og/longmao.png" alt="龙猫云 TotoroCloud 机场评测与推荐 · 科学上网" width="720">
+
+> 四档套餐全都不限在线设备、不限速：¥15/月 100G 的入门档和 1000G 大流量档同走官方标注的全 IPLC 专线、统一 1 倍率，一家人共用不用数台数；另有 ¥680/月的独享 IP 定制档给 TikTok 直播和跨境卖家。注意只能用自研客户端，2026 年出现过多次大面积故障，只建议月付试
+
+- **线路类型**：全 IPLC 专线（官方标注）
+- **主要协议**：自研客户端专用（协议未公开）
+- **流媒体解锁**：Netflix · Disney+ · ChatGPT · TikTok
+- **覆盖地区**：香港 / 新加坡 / 台湾 / 美国等（套餐页未列明，以官方客户端内的节点列表为准）
+- **起步价**：¥15 起 / 月 100G（2027 年起 ¥20）（月付 / 季付 / 半年付 / 年付 / 两年付 / 三年付（DIY 定制仅月付））
+- **最适合**：IPLC 专线 · 不限设备
+
+龙猫云（TotoroCloud）的长处是规则简单：VIP1 到 VIP4 都不限设备、不限速、1 倍率，全 IPLC 专线，档位之间只差流量，设备多的家庭不用为台数加钱。但它现在有两道硬门槛：一是 2026 年 4 月起关闭订阅链接，Clash、Shadowrocket 等第三方客户端都不能用；二是 2026 年下半年稳定性明显下滑，公开反馈里 9 月、10 月、11 月都有节点全部超时或登录失败的记录，随后又陆续恢复。适合当备用线路月付尝试，不适合当唯一主力，更不建议为了折扣直接买两年或三年。
+
+**完整评测与优惠信息 → [龙猫云 TotoroCloud 机场评测](https://air-xvc.github.io/longmao/)**
 
 ## Emby 影音机场推荐
 
@@ -787,6 +821,7 @@ KTM Cloud 是 2023 年上线的中转机场，采用 VMess + Hysteria2 双协议
 | [边界云加速器](https://air-xvc.github.io/lvpn/) | 优化中转（官网称 IEPL 优化线路 · 尊享 Pro 含国内低延迟专线入口） | VLESS | ChatGPT · Claude · Gemini · Netflix · Disney+ · YouTube 4K | ¥9.97 / 月 50G | AI 优化 + 稳定办公 |
 | [Tapcloud](https://air-xvc.github.io/tapcloud/) | 公网中转（含 IEPL 专线档） | VLESS-Vision · Hysteria2 · AnyTLS | Netflix · Disney+ · ChatGPT · MyTVSuper · HBO · Bahamut | ¥12 / 月 100G | 全平台流媒体解锁 |
 | [Tifa](https://air-xvc.github.io/tifa/) | 线路未公开（登录后查节点状态） | 以官网订阅为准 | Netflix · Disney+ · YouTube | ¥20 / 月 100G | 不限设备 · 平价口粮 |
+| [飞鸟云](https://air-xvc.github.io/flyingbird/) | 线路类型官网套餐页未标注（仅写「全球节点分布」） | 以官网订阅为准 | 以试用为准 | ¥15 / 月 100G | 全档不限设备 · 不限速 |
 | [快雷GO](https://air-xvc.github.io/kuailei/) | IEPL 专线 + 直连 | AnyTLS · VLESS | Netflix · Disney+ · ChatGPT · TikTok | ¥20 / 月 150G | 专线加速 · 全设备档 |
 | [好鸭](https://air-xvc.github.io/niceduck/) | 多入口隧道中转 | Shadowsocks | Netflix · Disney+ · YouTube · ChatGPT · Emby 影视库 | ¥12 / 月 | 追剧兼解锁 |
 | [流量光](https://air-xvc.github.io/llguang/) | BGP 中转 + 专线可选 | Trojan · Shadowsocks | Netflix · Disney+ · HBO · Spotify · TikTok · ChatGPT | ¥9.9 / 月 | 流媒体重度 |
@@ -814,6 +849,7 @@ KTM Cloud 是 2023 年上线的中转机场，采用 VMess + Hysteria2 双协议
 | [飞狗](https://air-xvc.github.io/feigou/) | 公网隧道中转 | Hysteria2 · VLESS · AnyTLS | Netflix · YouTube · ChatGPT | ¥6 / 月 500G | 大流量低价 · 不限设备 |
 | [顺畅网络](https://air-xvc.github.io/shunchang/) | 线路类型官网未公开（另有 ¥900/月 专线定制档） | 以官网订阅为准 | Netflix · Disney+ · YouTube | ¥11 / 月 500G | 年付白菜价 · 计费最全 |
 | [狗狗加速](https://air-xvc.github.io/doggygo/) | 集群负载均衡（标准档）+ 高速专线（高级档起） | Hysteria2 · AnyTLS · QUIC（官方客户端独家） | ChatGPT · Netflix · YouTube | ¥16.9 / 月 160G | 自研客户端 · 冷门落地全 |
+| [龙猫云](https://air-xvc.github.io/longmao/) | 全 IPLC 专线（官方标注） | 自研客户端专用（协议未公开） | Netflix · Disney+ · ChatGPT · TikTok | ¥15 / 月 100G（2027 年起 ¥20） | IPLC 专线 · 不限设备 |
 
 ## 30 秒教你怎么选机场
 
@@ -831,6 +867,7 @@ KTM Cloud 是 2023 年上线的中转机场，采用 VMess + Hysteria2 双协议
 - **既要 AI 工具（ChatGPT/Claude/Gemini）稳定不报错，又想要一档能上专线入口、稳定办公的机场** → 选 [边界云加速器](https://air-xvc.github.io/lvpn/)
 - **港剧日漫欧美剧全都追，想要一家解锁平台最全的机场** → 选 [Tapcloud](https://air-xvc.github.io/tapcloud/)
 - **多设备/全家一起连，想要不限速又便宜的口粮机场** → 选 [Tifa](https://air-xvc.github.io/tifa/)
+- **手机、电脑、平板、电视都要挂，又不想为设备数和速率加钱的个人或家庭** → 选 [飞鸟云](https://air-xvc.github.io/flyingbird/)
 - **冲海外专线速度、个人到团队多设备** → 选 [快雷GO](https://air-xvc.github.io/kuailei/)
 - **追剧 + 解锁，还想要 Emby** → 选 [好鸭](https://air-xvc.github.io/niceduck/)
 - **Netflix/Disney+/HBO 等全解锁重度用户** → 选 [流量光](https://air-xvc.github.io/llguang/)

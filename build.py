@@ -188,6 +188,9 @@ def emblem(a, size=64):
     ) % (s, s, esc(a["name"]), slug, c1, c2, slug, esc(a["initial"]))
 
 def client_hint(a):
+    if a.get("own_client"):  # 只支持官方客户端、不提供订阅链接的机场
+        return ('<div class="callout"><b>客户端提示：</b>本机场只支持官方自研客户端，'
+                '不提供订阅链接，Clash / Shadowrocket 等第三方客户端无法使用。</div>')
     p = " ".join(a["protocols"]).lower()
     if "hysteria2" in p:
         return ('<div class="callout"><b>客户端提示：</b>本机场含 Hysteria2 节点，请使用 '
@@ -364,14 +367,19 @@ def render_detail(a):
 
     # tutorial
     toc.append('<a href="#howto">新手上手</a>')
+    howto_steps = (
+        '<li><b>下载官方客户端。</b>登录官网，在下载页获取对应系统的客户端；iOS 按官网教程操作。</li>'
+        '<li><b>登录账号。</b>打开客户端，用注册时的邮箱和密码登录，节点会自动同步。</li>'
+        '<li><b>选节点并连接。</b>先测延迟，挑一个延迟低的节点开启即可。</li>'
+    ) if a.get("own_client") else (
+        '<li><b>复制订阅链接。</b>在用户中心找到“一键订阅 / 复制订阅地址”，复制你的专属链接。</li>'
+        '<li><b>安装客户端。</b>Windows 用 Clash Verge / v2rayN，安卓用 Hiddify / Karing，iOS 用 Shadowrocket。</li>'
+        '<li><b>导入并选节点。</b>把订阅粘贴进客户端、更新节点，挑一个延迟低的节点开启即可。</li>')
     howto_html = (
         '<h2 id="howto">新手上手：4 步开用</h2>' + client_hint(a) +
         '<ol class="steps">'
         '<li><b>注册并购买套餐。</b>打开 %s 官网注册账号，按需求选一档套餐下单。</li>'
-        '<li><b>复制订阅链接。</b>在用户中心找到“一键订阅 / 复制订阅地址”，复制你的专属链接。</li>'
-        '<li><b>安装客户端。</b>Windows 用 Clash Verge / v2rayN，安卓用 Hiddify / Karing，iOS 用 Shadowrocket。</li>'
-        '<li><b>导入并选节点。</b>把订阅粘贴进客户端、更新节点，挑一个延迟低的节点开启即可。</li>'
-        '</ol>' % esc(name))
+        '%s</ol>' % (esc(name), howto_steps))
 
     # faq
     faq_items = a.get("faq", [])
